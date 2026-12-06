@@ -25,6 +25,7 @@
 # йоба…ого
 # йобу
 ахєрєнний /adj.adv
+ахуєвати /v2.cf.advp :imperf
 ахуєвающий /adj :adjp:actv:imperf
 ахуєвший /adj :adjp:actv:perf
 ахуєнний /adj.adv \
@@ -123,6 +124,7 @@
 єбанутися /vr1 :perf                        # rv_oru
 єбануто adv
 єбанько /n20.p.<
+єбати /v1.cf :imperf
 єбать intj
 єбашити /v1.cf.it0 :imperf                      # rv_zna:rv_oru
 єбєня /np3
@@ -228,6 +230,7 @@
 косопиздити /v1 :imperf p=3                     # rv_zna
 кхуям adv
 медіаблядота /n10
+мля intj
 мозгойоб /n20.p
 мозгойобка /n10.p2
 мозгойобство /n2n
@@ -308,6 +311,7 @@
 ояїбу intj
 переїбати /v1 :perf                         # rv_zna:rv_oru
 перехуярити /v1 :perf                       # rv_zna:rv_oru:rv_dav
+пздц noninfl
 пизда /n10
 пиздак /n20.a.p
 пизданути /v1 :perf                         # rv_oru:rv_dav
@@ -324,7 +328,7 @@
 пиздитися /vr1.cf :imperf                        # rv_oru
 пиздиць noninfl
 пиздіння /n2n
-пиздіти /v1.cf.advp :imperf                 # rv_zna:rv_dav
+пиздіти /v1.cf.advp.it1 :imperf                 # rv_zna:rv_dav
 пиздливий /adj
 пиздливість /n30
 пиздло /n2n.<
@@ -484,6 +488,7 @@
 схуялі adv
 тиць-пиздиць intj
 уєбан /n20.a.p.<
+уєбати /v1 :perf
 уїбан /n20.a.p.<
 уїбанство /n2n
 уїбанський /adj

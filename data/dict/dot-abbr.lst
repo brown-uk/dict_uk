@@ -1,6 +1,6 @@
 # див. також http://lib.npu.edu.ua/full_txt/DSTU_3582_2013.pdf
 абз. noun:m:nv                  # абзац
-Авг. noun:m:nv:prop:fname       # Август
+Авг. noninfl:prop:fname         # Август
 австр. adj:nv:rinanim           # австрійський
 авт. noun:m:v_naz:nv:anim       # автор, напр. "Сьогодні (у четвер.  Авт.), вранці."
 авт. adj:nv                     # авторський
@@ -36,6 +36,7 @@
 бульв. noun:m:nv                # бульвар
 бурж. adj:nv:rinanim            # буржуазний
 в. noun:m:nv:anim               # виконувач (в.о.)
+вв. noninfl                     # віків
 вед. noun:m:nv:anim             # ведучий
 вел. adj:nv                     # великий
 викл. noun:m:nv:anim            # викладач
@@ -120,7 +121,7 @@
 інф. noun:f:nv:np               # інформація
 інш. adj:nv                     # інше тощо
 ірл. adj:nv:rinanim             # ірландський
-Іс. noun:m:nv:anim:prop:fname   # Ісая
+Іс. noninfl:prop:fname          # Ісая
 ісп. adj:nv:rinanim             # іспанський
 іст. adj:nv:rinanim             # історичний
 істор. adj:nv:rinanim           # історичний
@@ -135,7 +136,8 @@
 Кл. adj:m:nv:rinanim            # кличний
 кл. noun:m:nv
 кн. noun:f:nv                   # книга
-кн. noun:m:nv:anim              # князь
+кн. noun:m:nv:anim:np           # князь
+кн. noun:f:nv:anim:np           # княгиня
 коеф. noun:m:nv                 # коефіцієнт
 коз. adj:nv:rinanim             # козацький
 козац. adj:nv:rinanim           # козацький
@@ -160,7 +162,7 @@
 лекс. adj:nv                    # лексичний
 лекс. adj:nv                    # лексичний
 лит. adj:nv:rinanim             # литовський
-Лк. noun:anim:m:v_naz:nv:prop:fname     # Лука
+Лк. noninfl:prop:fname          # Лука
 м. noun:n:nv:np                 # місто
 м. noun:m:nv                    # (прожитковий) мінімум
 макс. adj:nv                    # максимальний
@@ -186,7 +188,7 @@
 моб. adj:nv:rinanim             # мобільний
 молд. adj:nv:rinanim            # молдовський
 моск. adj:nv:rinanim            # московський
-Мт. noun:anim:m:v_naz:nv:prop:fname     # Матвей
+Мт. noninfl:prop:fname          # Матвей
 н. noun:n:v_rod:nv              # (року) народження
 н. adj:f:nv:rinanim             # наша (ера)
 навч. adj:nv:rinanim            # навчальний
@@ -209,7 +211,7 @@
 одн. noun:f:nv                  # однини
 оз. noun:n:nv                   # озеро
 окр. adj:nv:rinanim             # окремий
-Ол. noun:m:nv:anim:prop:fname   # Олександр/Олег
+Ол. noun:m:nv:anim:prop:fname   # Олександр/Олег/Олесь
 оп. noun:m:nv                   # опис
 опубл. adj:nv:adjp:pasv:perf   # опублікований
 орг. noun:f:nv                  # організація
@@ -227,6 +229,7 @@
 перен. adv                      # переносно
 півд. noun:n:nv:np|adj:nv       # південь, південний
 півн. noun:n:nv:np|adj:nv       # північ, північний
+підполк. noun:m:nv:np           # підполковник
 підрзд. noun:m:nv               # підрозділ
 підруч. noun:m:nv               # підручник
 пл. noun:f:nv:np                # площа

@@ -19,6 +19,8 @@
 Арсенала Арсенал noun:m:v_rod:prop
 артбука артбук noun:inanim:m:v_rod
 аутсорсинга аутсорсинг noun:inanim:m:v_rod
+бабусів бабуся noun:anim:p:v_rod/v_zna
+бавовника бавовник noun:m:v_rod
 байопіка байопік noun:inanim:m:v_rod
 Балканів Балкани noun:p:v_rod:ns:prop:geo
 банкнотів банкнота noun:p:v_rod
@@ -79,6 +81,7 @@
 вибухли вибухнути verb:perf:past:p          #> вибухнули
 вибухло вибухнути verb:perf:past:n          #> вибухнуло
 вивісіть вивісити verb:perf:impr:p:2
+виводе виводити verb:perf:pres:s:3
 вигаптовано вигаптувати verb:perf:impers
 виглянсовано виглянсувати verb:perf:impers
 виготовіть виготовити verb:perf:impr:p:2
@@ -86,6 +89,7 @@
 видовжіть видовжити verb:perf:impr:p:2
 видруковано видрукувати verb:perf:impers    #> видрукувано
 вижий вижити verb:perf:impr:s:2             #> виживи
+виймив вийняти verb:perf:past:m
 викарбовано викарбувати verb:perf:impers        #> викарбувано
 викиніть викинути verb:perf:impr:p:2
 виковано викувати verb:perf:impers
@@ -111,6 +115,7 @@
 виріжіть вирізати verb:perf:impr:p:2
 вирушіть вирушити verb:perf:impr:p:2
 вирятовано вирятувати verb:perf:impers
+вискоче вискочити verb:perf:futr:s:3
 виставіть виставити verb:perf:impr:p:2
 вистреліть вистрелити verb:perf:impr:p:2
 витлумачіть витлумачити verb:perf:impr:p:2
@@ -154,6 +159,8 @@
 города город noun:m:v_rod
 госпіталя госпіталь noun:m:v_rod            #> госпіталю
 гостела гостел noun:m:v_rod
+готелей готель noun:inanim:p:v_rod
+готеля готель noun:inanim:m:v_rod
 графена графен noun:m:v_rod
 гривнів гривня noun:p:v_rod
 грісі гріх noun:m:v_mis
@@ -167,6 +174,7 @@
 ґрунта ґрунт noun:inanim:p:v_naz/v_zna      # заст.
 ґрунти ґрунт noun:inanim:p:v_naz/v_zna
 дасиш дати verb:perf:futr:s:2
+дверий двері noun:inanim:p:v_rod:ns
 держсектора держсектор noun:m:v_rod
 деталів деталь noun:inanim:p:v_rod
 дзвоне дзвонити verb:imperf:pres:s:3
@@ -176,6 +184,7 @@
 доводе доводити verb:imperf:pres:s:3
 доводіть доводити verb:imperf:impr:p:2
 додаш додати verb:perf:futr:s:2             #> додаси
+долоней долоня noun:inanim:p:v_rod
 дописа допис noun:m:v_rod
 досвітка досвіток noun:m:v_rod
 дотепа дотеп noun:m:v_rod
@@ -321,6 +330,8 @@
 керамограніта керамограніт noun:m:v_rod
 Київа Київ noun:m:v_rod:prop:geo
 Київі Київ noun:m:v_dav/v_mis:prop:geo
+Київом Київ noun:m:v_oru:prop:geo
+Київу Київ noun:m:v_dav:prop:geo
 Китая Китай noun:m:v_rod:prop:geo           #> Китаю
 кіоска кіоск noun:m:v_rod
 кітла котел noun:m:v_rod
@@ -370,6 +381,7 @@
 Манхеттена Манхеттен noun:m:v_rod:prop:geo
 Марусе Маруся noun:anim:f:v_kly:prop:fname      #> Марусю
 Массачусетса Массачусетс noun:m:v_rod:prop:geo
+матусе матуся noun:anim:f:v_kly
 машіть махати verb:imperf:impr:p:2
 медалів медаль noun:p:v_rod
 мема мем noun:m:v_rod
@@ -400,6 +412,7 @@
 наїсишся наїстися verb:rev:perf:futr:s:2
 налагодіть налагодити verb:perf:impr:p:2
 наріччів наріччя noun:p:v_rod                       #> наріч
+наробе наробити verb:perf:futr:s:3
 насипе засипати verb:perf:futr:s:3
 насипемо засипати verb:perf:futr:p:1
 насипете засипати verb:perf:futr:p:2
@@ -477,6 +490,7 @@
 піт-стопа піт-стоп noun:m:v_rod             #> піт-стопу
 плавле пливти verb:imperf:pres:s:3
 плагіна плагін noun:m:v_rod
+планетарія планетарій noun:inanim:m:v_rod
 пластирем пластир noun:m:v_oru
 плате платити verb:imperf:pres:s:3
 плечами плече noun:inanim:p:v_oru
@@ -542,6 +556,9 @@
 рештків рештка noun:p:v_rod:ns              #> решток
 римара римар noun:anim:m:v_rod/v_zna
 ріпака ріпак noun:m:v_rod
+річам річ noun:inanim:p:v_dav
+річами річ noun:inanim:p:v_oru
+річах річ noun:inanim:p:v_mis
 робе робити verb:imperf:pres:s:3                            #> робить
 рова рів noun:m:v_rod
 роде родити verb:imperf:pres:s:3
@@ -567,6 +584,7 @@
 скіке noninfl
 скрипта скрипт noun:m:v_rod
 слізми сльоза noun:p:v_oru
+служе служити verb:imperf:pres:s:3
 сорома сором noun:m:v_rod
 статею стаття noun:f:v_oru
 статтей стаття noun:p:v_rod                 #> статей
@@ -598,8 +616,13 @@
 трафіка трафік noun:m:v_rod
 тремтючи тремтючи advp:imperf
 тренінга тренінг noun:m:v_rod
+трісла тріснути verb:perf:past:f
+трісли тріснути verb:perf:past:p
+трісло тріснути verb:perf:past:n
 трьохста триста numr:p:v_rod/v_zna          #> трьохсот
+туфлів туфля noun:inanim:p:v_rod
 уводе уводити verb:imperf:pres:s:3
+усеї увесь adj:f:v_rod:pron:gen
 усим увесь adj:m:v_oru/v_mis:pron:gen
 усим увесь adj:n:v_oru/v_mis:pron:gen
 усим увесь adj:p:v_dav:pron:gen
@@ -608,6 +631,8 @@
 фейлетона фейлетон noun:inanim:m:v_rod
 фейсбука фейсбук noun:m:v_rod               #> фейсбуку
 фігньою фігня noun:inanim:f:v_oru
+фіндіпошівець /n22.a.p.<
+фіндіпошівський /adj
 фінсектора фінсектор noun:inanim:m:v_rod
 фразеологізма фразеологізм noun:m:v_rod
 Франтішка Франтішек noun:anim:m:v_rod/v_zna:prop:lname
@@ -628,6 +653,8 @@
 хоругів хоругва noun:p:v_rod
 хостела хостел noun:m:v_rod
 хотять хотіти verb:imperf:pres:p:3
+цвинтара цвинтар noun:inanim:m:v_rod
+цвинтару цвинтар noun:inanim:m:v_dav/v_mis
 цеберків цеберко noun:inanim:p:v_rod
 циганів циган noun:anim:p:v_rod/v_zna
 цугцванзі цугцванг noun:m:v_mis
@@ -636,11 +663,13 @@
 чоловік чоловік noun:anim:p:v_rod/v_zna
 чотирі чотири numr:p:v_naz/v_zna
 чотирьохста чотириста numr:p:v_rod/v_zna    #> чотирьохсот
+шатрів шатро noun:inanim:p:v_rod
 шеклів шекель noun:p:v_rod
 шестиста шістсот numr:p:v_rod               #> шестисот
 ширіть ширити verb:imperf:impr:p:2
 шости шість numr:p:v_rod/v_dav/v_mis
 шоці шок noun:m:v_mis                       #> шоку
+шпалерів шпалера noun:inanim:p:v_rod
 щелепів щелепа noun:inanim:p:v_rod
 ЮКОСа ЮКОС noun:m:v_rod:prop
 ютуба ютуб noun:m:v_rod                     #> ютубу
