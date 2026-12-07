@@ -196,9 +196,6 @@
 бейгл /n20.p
 бейскомандер /n20.a.p.<
 бейскомандерка /n10.p2.<
-бекап /n20.p
-бекап /n20.a.p
-бекапити /v1.cf.advp :imperf                # rv_zna:rv_oru
 бекграунд /n20.p
 бекдор /n20.p.ke
 беклог /n20
@@ -542,7 +539,6 @@
 галімий /adj.adv
 галюн /n20.a.p
 галюник /n20.a.p
-гандон /n20.a.p
 гарасмент /n20
 гардлайнер /n20.a.p.ke.<
 гарнявчик /n20.a.p.<
@@ -939,8 +935,6 @@
 забанити /v1.is0.it0.it1b :perf               # rv_zna
 забашляний /adj :adjp:pasv:perf
 забашляти /v2.isNo :perf                      # rv_zna:rv_dav
-забекапити /v1.is0 :perf                                # rv_zna:rv_oru:rv_dav
-забекаплений /adj :adjp:pasv:perf
 забембаний /adj :adjp:pasv:perf
 забембаність /n30
 забембати /v2 :perf                         # rv_zna:rv_oru
@@ -1753,6 +1747,7 @@
 мегакамбек /n20
 мегафайт /n20.p
 медійці /np2.<
+медляк /n20.a.p :coll
 мейд noninfl:foreign
 мейк /n20.p # мейкап
 мейкап /n20

@@ -101,7 +101,7 @@ class Stemmer {
 
         def file = new File(baseDir, "out/dict_corp_vis.txt")
 
-        Pattern discardPattern = Pattern.compile(/-|abbr|pron|alt|arch|bad|slang|subst|[lp]name|comp[cs]|:nv/)
+        Pattern discardPattern = Pattern.compile(/-|abbr|pron|alt|arch|bad|slang|subst|vulg|obsc|[lp]name|comp[cs]|:nv/)
 
         def allLines = file.readLines('UTF-8')
 
@@ -340,7 +340,7 @@ class Stemmer {
 //            (Pattern.compile(/(ор(юв)?)ане$/)): '$0',
             (Pattern.compile(/(а)(не)$/)): '', // спродане
 //            (Pattern.compile(/(.{3})ема$/)): '$1',
-            (Pattern.compile(/(.{3,}?)((ени)цтво|ество|еньк[ао]|енко)$/)): '$1',
+            (Pattern.compile(/(.{3,}?)((ени)цтво|ество|еньк[ао]|енко|ійко)$/)): '$1',
             (Pattern.compile(/(.{3,}?)у(ація|йованість|ювання|атор(ка)?)$/)): '$1',
 
             (Pattern.compile(/(.{3,}?)(?<!міт)[іи]нг(іст(ка)?|ізм|ування)?$/)): '$1',
