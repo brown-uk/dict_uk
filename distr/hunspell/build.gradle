@@ -13,10 +13,10 @@ repositories {
 
 
 dependencies {
-    implementation group: 'org.apache.groovy', name: 'groovy', version: '4.0.+'
-    implementation group: 'org.apache.groovy', name: 'groovy-cli-picocli', version: '4.0.+'
-    implementation group: 'commons-cli', name: 'commons-cli', version: '1.4'
-    implementation group: 'ch.qos.logback', name: 'logback-classic', version: '1.5.+'
+    implementation "org.apache.groovy:groovy:4.0.+"
+    implementation "org.apache.groovy:groovy-cli-picocli:4.0.+"
+    implementation "commons-cli:commons-cli:1.4"
+    implementation "ch.qos.logback:logback-classic:1.5.+"
 
     testImplementation platform('org.junit:junit-bom:5.14.+') // Or the latest version
     testImplementation 'org.junit.jupiter:junit-jupiter'
@@ -123,6 +123,7 @@ task testHunspellGood(type: Exec) { //, dependsOn: hunspell) {
     txt += " всього усього"
     txt += " більш найменш перш" //  якнайскоріш
     txt += " кури курей гуси гусей"
+    txt += " PDF-файл, Wi-Fi-мережа COVID-19 H2O A4 Linux-ом"
 
     def cmd = "echo $txt | hunspell -d $outDir/uk_UA | grep -E '^&'" + '; [ $? == 1 ]'
     commandLine "sh", "-c", "${cmd}"
@@ -133,6 +134,7 @@ task testHunspellBad (type: Exec) { //, dependsOn: hunspell) {
     txt += " увсього визначіть вимажіть  підем"
     txt += " ніштяк гарная пірвати стріляючий февдалізм"
     txt += " півгодини проект"
+    txt += " дiвчина"   // Latin letter i instead of Cyrillic і
     // txt += " сміючися певніш"
 
     def cmd = "echo $txt | hunspell -d $outDir/uk_UA | grep -E '^(\\+|\\*)'" + '; [ $? == 1 ]'
