@@ -391,6 +391,7 @@
 миса мис noun:inanim:m:v_rod
 міометрія міометрій noun:m:v_rod
 Мірчи Мірча noun:anim:m:v_rod/v_dav/v_mis:prop:fname       #> Мірчі
+міфа міф noun:inanim:m:v_rod
 міщане міщанин noun:anim:p:v_naz/v_kly
 мні я noun:anim:s:v_dav:pron:pers:1
 могорича могорич noun:m:v_rod
@@ -421,6 +422,7 @@
 наструнчіть наструнчити verb:perf:impr:p:2
 незалежносте незалежність noun:inanim:f:v_rod
 непотрібен непотрібний adj:m:v_naz:short:predic    #> не потрібен
+непотрібу непотріб noun:anim:m:v_rod/v_mis
 несамовитіє несамовитіти verb:imperf:pres:s:3
 нишпоріть нишпорити verb:imperf:impr:p:2
 нівечіть нівечити verb:imperf:impr:p:2
@@ -518,6 +520,7 @@
 послусі послух noun:m:v_mis
 поставе поставити verb:perf:futr:s:3
 постеле постелити verb:perf:futr:s:3
+постілі постеля noun:inanim:f:v_rod/v_dav/v_mis
 посуде посудити verb:perf:futr:s:3
 потенціала потенціал noun:inanim:m:v_rod
 пофрілансіть пофрілансити verb:perf:impr:p:2
@@ -581,6 +584,7 @@
 семиста сімсот numr:p:v_rod                 #> семисот
 сиквела сиквел noun:m:v_rod
 символа символ noun:m:v_rod
+симулякра симулякр noun:m:v_rod
 сине син noun:m:v_kly:anim                  #> синє|сину
 сине синій adj:n:v_naz/v_zn2/v_kly
 сипляться сипатися verb:rev:imperf:pres:p:3
