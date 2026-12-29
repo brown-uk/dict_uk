@@ -376,7 +376,8 @@
 локдауна локдаун noun:m:v_rod
 ломе ломити verb:imperf:pres:s:3
 маєтка маєток noun:m:v_rod
-майоріють майоріти verb:imperf:pres:p:3     #> майорять
+майоріє майоріти verb:imperf:pres:s:3           #> майорить
+майоріють майоріти verb:imperf:pres:p:3         #> майорять
 Мангеттена Мангеттен noun:m:v_rod:prop:geo
 Манхеттена Манхеттен noun:m:v_rod:prop:geo
 Марусе Маруся noun:anim:f:v_kly:prop:fname      #> Марусю

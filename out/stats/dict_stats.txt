@@ -1,8 +1,8 @@
-Всього лем: 452151
-  словникових лем (без advp/bad/alt/vulg/obsc/abbr, двовидові дієслова, як одна лема) 340525
+Всього лем: 452145
+  словникових лем (без advp/bad/alt/vulg/obsc/abbr, двовидові дієслова, як одна лема) 340520
 
 Частоти за тегами:
-adj 110316
+adj 110312
      compb 2402
      imperf 7995
      nv 174
@@ -17,11 +17,11 @@ intj 527
 noninfl 1160
      fname 4
      prop 9
-noun 194961
+noun 194959
      anim 69463
      fname 5884
      geo 20883
-     inanim 125400
+     inanim 125398
      lname 33853
      nv 17838
      pname 1043
